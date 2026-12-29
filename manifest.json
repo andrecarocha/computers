@@ -1,0 +1,8 @@
+{
+  "api": 2,
+  "name": "andrecarocha",
+  "version": "1.0.0",
+  "title": "Computers",
+  "size": "content",
+  "reads": ["computers.resources"]
+}
